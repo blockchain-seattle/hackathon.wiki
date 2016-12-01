@@ -2,37 +2,28 @@
 
 We need to develop this list and consolidate categories where possible/reasonable.
 
-## Identity
+## Identity & Privacy
 
 Projects improve ability of individuals to prove identity and to control their own identity and information.
 
-### Privacy
-
-Consolidate under identity?
-
-## Communications
+## Communications & Media
 
 Projects to decentralize or improve communications between individuals and groups.
 
-## Media
+## Health
 
-## Health and Healthcare
-
-## Legal
-
-## Sustainability
-
-## Government
+## Legal & Government
 
 ## Internet of Things (IoT)
 
-## Enterprise Systems
+## Archive
+### Inclusion
+### Sustainability
+### Empowerment
+### Finance
+### Payments
+### Enterprise Systems
 
-## Empowerment
 
 Opening new markets.
-
-## Finance
-
-## Payments
 
