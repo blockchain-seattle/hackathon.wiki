@@ -16,6 +16,8 @@ Projects to decentralize or improve communications between individuals and group
 
 ## Internet of Things (IoT)
 
+## Energy
+
 ## Archive
 ### Inclusion
 ### Sustainability
