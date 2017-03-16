@@ -136,7 +136,8 @@
 
 [Xapo, the history of money](http://youtu.be/IP0jCjyrew8)
 
-##Courses
+## Courses
+
 [Bitcoin and Cryptocurrency Technologies ](https://www.coursera.org/learn/cryptocurrency) - Princeton University
 
 [Bitcoin or How I learned to stop worrying and love Crypto ](https://www.udemy.com/bitcoin-or-how-i-learned-to-stop-worrying-and-love-crypto/#/) - Udemy
